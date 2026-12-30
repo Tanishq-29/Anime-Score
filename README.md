@@ -23,6 +23,9 @@ The dataset contains anime metadata, from which the following features were sele
 | Popularity | Anime popularity rank |
 | Score | Numerical anime score (target) |
 
+For dataset download and setup instructions, refer to data/README.md.
+
+
 ## Methodology
 
 ### 1. Data Exploration
@@ -70,9 +73,6 @@ The Linear Regression model achieved lower prediction error and explained approx
 
 ```
 Anime-Review/
-│
-├── anime_recommendation_dataset/
-|   └── anime.csv
 │
 ├── data/
 |   └── README.md
