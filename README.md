@@ -77,6 +77,8 @@ Anime-Review/
 ├── data/
 |   └── README.md
 |
+├── .gitignore
+|
 ├── Anime_Review_Project.ipynb
 │
 ├── README.md
